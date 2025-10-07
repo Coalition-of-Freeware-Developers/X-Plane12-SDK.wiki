@@ -5,21 +5,21 @@
 ***
 
 ## XPC Documentation
-* [XPCBroadcaster](wiki/XPCBroadcaster.md)
-* [XPCDisplay](wiki/XPCDisplay.md)
-* [XPCListener](wiki/XPCListener.md)
+* [XPCBroadcaster](wiki/XPCBroadcaster)
+* [XPCDisplay](wiki/XPCDisplay)
+* [XPCListener](wiki/XPCListener)
 
 ***
 
 ## XPLM Documentation
-* [XPLMCamera](wiki/XPLMCamera.md)
-* [XPLMDataAccess](wiki/XPLMDataAccess.md)
-* [XPLMDefs](wiki/XPLMDefs.md)
-* [XPLMDisplay](wiki/XPLMDisplay.md)
-* [XPLMGraphics](wiki/XPLMGraphics.md)
-* [XPLMInstance](wiki/XPLMInstance.md)
-* [XPLMMap](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMap.md)
-* [XPLMMenus](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMenus.md)
+* [XPLMCamera](wiki/XPLMCamera)
+* [XPLMDataAccess](wiki/XPLMDataAccess)
+* [XPLMDefs](wiki/XPLMDefs)
+* [XPLMDisplay](wiki/XPLMDisplay)
+* [XPLMGraphics](wiki/XPLMGraphics)
+* [XPLMInstance](wiki/XPLMInstance)
+* [XPLMMap](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMap)
+* [XPLMMenus](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMenus)
 * [XPLMNavigation](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMNavigation.md)
 * [XPLMPlanes](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMPlanes.md)
 * [XPLMPlugin](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMPlugin.md)
