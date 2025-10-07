@@ -1,4 +1,3 @@
----
 <div align="center">
   <ul>
     <a style="text-align: center, font-style: bold">Copyright © 2025 Coalition of Freeware Developers</a>
