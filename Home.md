@@ -1,4 +1,4 @@
-<h1 align="center">THE X-PLANE PLUGIN SDK</h1>
+# THE X-PLANE PLUGIN SDK
 
 This repository mirrors the current X-Plane SDK found on the X-Plane developer website. This repository contains the files necessary to build plugins for X-Plane.
 The X-Plane plugin website can be found [here](https://developer.x-plane.com/sdk/) if you wish to download it directly from their website.
