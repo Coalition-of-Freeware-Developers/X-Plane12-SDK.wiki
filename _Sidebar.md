@@ -5,19 +5,19 @@
 ***
 
 ## XPC Documentation
-* [XPCBroadcaster](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPCBroadcaster.md)
-* [XPCDisplay](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPCDisplay.md)
-* [XPCListener](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPCListener.md)
+* [XPCBroadcaster](wiki/XPCBroadcaster.md)
+* [XPCDisplay](wiki/XPCDisplay.md)
+* [XPCListener](wiki/XPCListener.md)
 
 ***
 
 ## XPLM Documentation
-* [XPLMCamera](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMCamera.md)
-* [XPLMDataAccess](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMDataAccess.md)
-* [XPLMDefs](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMDefs.md)
-* [XPLMDisplay](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMDisplay.md)
-* [XPLMGraphics](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMGraphics.md)
-* [XPLMInstance](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMInstance.md)
+* [XPLMCamera](wiki/XPLMCamera.md)
+* [XPLMDataAccess](wiki/XPLMDataAccess.md)
+* [XPLMDefs](wiki/XPLMDefs.md)
+* [XPLMDisplay](wiki/XPLMDisplay.md)
+* [XPLMGraphics](wiki/XPLMGraphics.md)
+* [XPLMInstance](wiki/XPLMInstance.md)
 * [XPLMMap](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMap.md)
 * [XPLMMenus](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMMenus.md)
 * [XPLMNavigation](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/blob/00adfb3089a3cda3a9ef0764e371630053af7a93/docs/XPLMNavigation.md)
