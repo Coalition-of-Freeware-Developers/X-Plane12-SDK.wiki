@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Home](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/wiki)
-* [Release Notes](https://github.com/Coalition-of-Freeware-Developers/X-Plane12-SDK/wiki/Release-Notes)
+* [Release Notes](wiki/Release-Notes)
 
 ***
 
